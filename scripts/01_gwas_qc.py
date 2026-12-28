@@ -2,7 +2,7 @@
 """Step 1. Check the public heel bone density GWAS and find its main regions.
 
 Input : data/ebmd_gwas.txt.gz  (Morris et al. 2019, GWAS Catalog GCST006979, GRCh37)
-Output: work/ebmd_clean.tsv.gz, work/magma_input.tsv, results/*.tsv, figures/1_*.png, figures/2_*.png
+Output: work/ebmd_clean.tsv.gz, work/magma_input.tsv, results/*.tsv, figures/1_bmd_qq.png
 """
 import os
 import sys
@@ -97,15 +97,5 @@ ax.set(xlabel="Expected −log10(P)", ylabel="Observed −log10(P), log scale ab
        title="Observed P values against chance")
 ax.legend(loc="upper left"); fig.savefig("figures/1_bmd_qq.png"); plt.close(fig)
 
-size = d.groupby("CHR").BP.max(); off = size.cumsum().shift(fill_value=0)
-q = d[d.P < 1e-3]
-fig, ax = plt.subplots(figsize=(9, 4.1), layout="constrained")
-ax.scatter(q.BP + q.CHR.map(off), q.LOGP, s=3, lw=0, rasterized=True, c=np.where(q.CHR % 2, "#5B6B7B", "#A9B4BF"))
-ax.scatter(lead.BP + lead.CHR.map(off), lead.LOGP, s=9, lw=0, c="#D55E00", label=f"Top SNP of each region ({len(lead)})", zorder=3)
-ax.axhline(-np.log10(GW), color="black", lw=0.9, ls="--", label="P = 5×10⁻⁸")
-yscale(ax, 5); ax.set_ylim(3, 420); ax.set_xlim(-2e7, off.iloc[-1] + size.iloc[-1] + 2e7)
-ax.set_xticks([off[c] + size[c] / 2 for c in size.index], [str(c) if c < 13 or c % 2 == 0 else "" for c in size.index])
-ax.set(xlabel="Chromosome", ylabel="−log10(P), log scale above 10")
-fig.legend(loc="outside upper right", ncols=2); ax.set_title("Heel bone density GWAS, 426,824 people", pad=6)
-fig.savefig("figures/2_bmd_manhattan.png"); plt.close(fig)
+# The Manhattan and quality control figures are drawn in step 7, once gene positions are available
 print(f"\nfinished in {time.time() - t0:.0f} s")

@@ -79,7 +79,13 @@ MAGMA gave 228 strong genes exactly the same P value, 5e-10, although some conta
 
 ## Data check
 
+![Quality control of the GWAS variants](figures/5_gwas_quality_control.png)
+
+*Quality control. Most variants were removed because they are rare (4.4 million) or were not imputed reliably (1.9 million). The people had already been checked by the original study.*
+
 ![Manhattan plot](figures/2_bmd_manhattan.png)
+
+*Each grey dot is a SNP. Significant SNPs less than 1 Mb apart are grouped into one region, and the orange dot is the SNP with the smallest P value in that region. Names show the gene nearest to the 12 strongest regions; the nearest gene is not always the one responsible.*
 
 - 7,435,355 SNPs after filtering; 523 significant regions by simple 1 Mb grouping (the original study reports 515 loci).
 - Genomic inflation (lambda) is 2.0. This is plausible for a trait influenced by thousands of SNPs in a very large sample, but lambda alone cannot rule out bias. LD score regression would be the next test.
@@ -89,8 +95,9 @@ MAGMA gave 228 strong genes exactly the same P value, 5e-10, although some conta
 
 | Step | Script |
 |---|---|
-| GWAS quality control, regions, plots. Uses `P.NI`, the P value its authors recommend for bone density | `01_gwas_qc.py` |
+| GWAS quality control, regions, QQ plot. Uses `P.NI`, the P value its authors recommend for bone density | `01_gwas_qc.py` |
 | SNPs to genes with MAGMA (gene plus 10 kb each side, 1000 Genomes European LD) | `02_magma.sh` |
+| Quality control figure and labelled Manhattan plot | `07_gwas_figures.py` |
 | Export raw counts and labels from Seurat | `03_export_cells.R` |
 | Score cells with scDRS against 1,000 random matched gene sets, adjusting for donor and genes detected | `04_score_cells.py` |
 | Score 74 published trait gene lists in the same cells | `05_trait_panel.py`, `overnight.sh` |
@@ -115,7 +122,7 @@ Needs Linux, conda, R with SeuratObject, about 16 GB of RAM and 10 GB of disk. T
 ```bash
 conda env create -f environment.yml && conda env create -f environment-cells.yml
 mkdir -p data && curl -L -o data/ebmd_gwas.txt.gz https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/Biobank2-British-Bmd-As-C-Gwas-SumStats.txt.gz
-conda activate gwas  && python scripts/01_gwas_qc.py && bash scripts/02_magma.sh      # about 1 hour
+conda activate gwas  && python scripts/01_gwas_qc.py && bash scripts/02_magma.sh && python scripts/07_gwas_figures.py   # about 1 hour
 Rscript scripts/03_export_cells.R path/to/annotated_seurat.rds
 conda activate cells && python scripts/04_score_cells.py                              # about 10 minutes
 bash scripts/overnight.sh path/to/trait_gene_lists                                    # about 4 hours
