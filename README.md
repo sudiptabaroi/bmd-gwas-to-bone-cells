@@ -2,6 +2,40 @@
 
 A genome-wide association study (GWAS) shows which genes are linked to a trait, but not which cells they act in. This project combines a public heel bone density GWAS (426,824 people) with single-cell RNA-seq from human femoral heads (19,073 mesenchymal cells, 12 donors) to ask which cell types use those genes more than expected by chance.
 
+## How it works
+
+```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 420}}}%%
+flowchart TD
+    A["<b>Bone density GWAS</b><br/>Published results from<br/>426,824 people"]
+    B["<b>Quality control</b><br/>7,435,355 SNPs kept"]
+    M["<b>MAGMA: SNPs to genes</b><br/>18,120 genes tested<br/>2,531 significant"]
+    L["<b>Bone density genes</b><br/>List A: all significant*<br/>List B: 1,000 genes"]
+    X["<b>Single-cell RNA-seq</b><br/>Femoral heads<br/>12 donors (GSE253355)"]
+    Y["<b>Annotated cells</b><br/>19,073 mesenchymal cells<br/>8 cell types"]
+    S["<b>scDRS: score every cell</b><br/>Are these genes expressed<br/>more than 1,000 random<br/>gene lists?"]
+    T["<b>Check 1: is it specific?</b><br/>Score the same cells<br/>for 73 other traits"]
+    K["<b>Check 2: which genes?</b><br/>Remove known bone and<br/>osteoblast marker genes"]
+    R["<b>Answer</b><br/>Bone density ranks 1st of 74<br/>traits in osteoblasts and<br/>osteoblast/early osteocytes"]
+
+    A --> B --> M --> L --> S
+    X --> Y --> S
+    S --> T --> R
+    S --> K --> R
+
+    classDef gwas fill:#DCEBF7,stroke:#0072B2,color:#111
+    classDef cell fill:#FCE5D4,stroke:#D55E00,color:#111
+    classDef step fill:#F2F2F2,stroke:#666,color:#111
+    classDef result fill:#DDF1E8,stroke:#009E73,color:#111
+    class A,B,M,L gwas
+    class X,Y cell
+    class S,T,K step
+    class R result
+```
+
+Blue: GWAS. Orange: single-cell data. Grey: analysis and checks. Green: result.  
+*Outside the MHC, a region whose genes cannot be told apart reliably.
+
 ## Answer
 
 **Osteoblasts and the osteoblast/early osteocyte cluster express the genes linked to bone density more strongly than expected by chance.**
