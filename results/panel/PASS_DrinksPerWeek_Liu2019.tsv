@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_DrinksPerWeek_Liu2019	Adipo-CAR	6446	897	1000	0.125874	1.10205	-0.197347	-0.0183237
+PASS_DrinksPerWeek_Liu2019	Fibroblast	389	897	1000	0.00799201	3.14493	3.1444	1.3656
+PASS_DrinksPerWeek_Liu2019	Fibroblast/Articular Chondrocyte	1247	897	1000	0.104895	1.3261	1.27059	0.403744
+PASS_DrinksPerWeek_Liu2019	Osteoblast	2297	897	1000	0.952048	-1.6479	-1.59936	-0.398903
+PASS_DrinksPerWeek_Liu2019	Osteoblast/Early Osteocyte	98	897	1000	0.969031	-1.6478	-1.42061	-0.853619
+PASS_DrinksPerWeek_Liu2019	Pre-osteoblast	4300	897	1000	0.658342	-0.413415	-1.4877	-0.179664
+PASS_DrinksPerWeek_Liu2019	Smooth muscle cell	126	897	1000	0.012987	2.50205	1.92	0.495172
+PASS_DrinksPerWeek_Liu2019	Stromal/Osteo-CAR	4170	897	1000	0.004995	2.83263	1.61401	0.190294

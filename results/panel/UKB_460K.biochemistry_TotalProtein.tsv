@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_TotalProtein	Adipo-CAR	6446	914	1000	0.0609391	1.61212	0.404329	0.0343614
+UKB_460K.biochemistry_TotalProtein	Fibroblast	389	914	1000	0.0889111	1.40223	1.41772	0.522302
+UKB_460K.biochemistry_TotalProtein	Fibroblast/Articular Chondrocyte	1247	914	1000	0.0829171	1.333	0.998847	0.29103
+UKB_460K.biochemistry_TotalProtein	Osteoblast	2297	914	1000	0.327672	0.397574	-0.416664	-0.0888325
+UKB_460K.biochemistry_TotalProtein	Osteoblast/Early Osteocyte	98	914	1000	0.664336	-0.478536	-0.490566	-0.289916
+UKB_460K.biochemistry_TotalProtein	Pre-osteoblast	4300	914	1000	0.703297	-0.583639	-1.79667	-0.198124
+UKB_460K.biochemistry_TotalProtein	Smooth muscle cell	126	914	1000	0.010989	2.69215	2.34338	0.5719
+UKB_460K.biochemistry_TotalProtein	Stromal/Osteo-CAR	4170	914	1000	0.0629371	1.60566	0.510919	0.0538972

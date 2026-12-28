@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_Type_2_Diabetes	Adipo-CAR	6446	910	1000	0.343656	0.386007	-0.319948	-0.0299788
+PASS_Type_2_Diabetes	Fibroblast	389	910	1000	0.131868	1.11501	0.828193	0.308687
+PASS_Type_2_Diabetes	Fibroblast/Articular Chondrocyte	1247	910	1000	0.034965	2.03903	1.68731	0.518
+PASS_Type_2_Diabetes	Osteoblast	2297	910	1000	0.791209	-0.802337	-0.577979	-0.140792
+PASS_Type_2_Diabetes	Osteoblast/Early Osteocyte	98	910	1000	0.358641	0.36201	0.576869	0.330537
+PASS_Type_2_Diabetes	Pre-osteoblast	4300	910	1000	0.946054	-1.5489	-1.27985	-0.152116
+PASS_Type_2_Diabetes	Smooth muscle cell	126	910	1000	0.243756	0.612309	0.80247	0.198014
+PASS_Type_2_Diabetes	Stromal/Osteo-CAR	4170	910	1000	0.321678	0.434737	0.711178	0.0833033

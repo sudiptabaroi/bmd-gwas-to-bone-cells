@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_LDLdirect	Adipo-CAR	6446	910	1000	0.013986	2.47194	2.05603	0.186868
+UKB_460K.biochemistry_LDLdirect	Fibroblast	389	910	1000	0.949051	-1.47936	-1.52744	-0.559829
+UKB_460K.biochemistry_LDLdirect	Fibroblast/Articular Chondrocyte	1247	910	1000	0.852148	-0.952593	-1.22862	-0.369855
+UKB_460K.biochemistry_LDLdirect	Osteoblast	2297	910	1000	0.87013	-1.0747	-1.92328	-0.449414
+UKB_460K.biochemistry_LDLdirect	Osteoblast/Early Osteocyte	98	910	1000	0.99001	-1.90699	-1.95132	-1.12921
+UKB_460K.biochemistry_LDLdirect	Pre-osteoblast	4300	910	1000	0.01998	2.08461	0.888847	0.0963712
+UKB_460K.biochemistry_LDLdirect	Smooth muscle cell	126	910	1000	0.177822	0.949676	1.15858	0.283252
+UKB_460K.biochemistry_LDLdirect	Stromal/Osteo-CAR	4170	910	1000	0.253746	0.66135	0.363974	0.0401228

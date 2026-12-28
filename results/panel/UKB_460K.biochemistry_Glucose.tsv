@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_Glucose	Adipo-CAR	6446	899	1000	0.727273	-0.619421	-1.43663	-0.135521
+UKB_460K.biochemistry_Glucose	Fibroblast	389	899	1000	0.335664	0.389595	0.378642	0.143193
+UKB_460K.biochemistry_Glucose	Fibroblast/Articular Chondrocyte	1247	899	1000	0.101898	1.31086	1.25636	0.381641
+UKB_460K.biochemistry_Glucose	Osteoblast	2297	899	1000	0.258741	0.583053	0.708445	0.171161
+UKB_460K.biochemistry_Glucose	Osteoblast/Early Osteocyte	98	899	1000	0.218781	0.616568	0.525559	0.317635
+UKB_460K.biochemistry_Glucose	Pre-osteoblast	4300	899	1000	0.0809191	1.43957	0.912694	0.105937
+UKB_460K.biochemistry_Glucose	Smooth muscle cell	126	899	1000	0.0779221	1.41981	-0.458758	-0.11866
+UKB_460K.biochemistry_Glucose	Stromal/Osteo-CAR	4170	899	1000	0.708292	-0.556253	-1.08751	-0.125396

@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_Celiac	Adipo-CAR	6446	886	1000	0.586414	-0.209002	-0.715762	-0.0695349
+PASS_Celiac	Fibroblast	389	886	1000	0.762238	-0.697	-0.531619	-0.209241
+PASS_Celiac	Fibroblast/Articular Chondrocyte	1247	886	1000	0.336663	0.388149	0.294415	0.0918719
+PASS_Celiac	Osteoblast	2297	886	1000	0.0819181	1.35782	0.864938	0.221518
+PASS_Celiac	Osteoblast/Early Osteocyte	98	886	1000	0.121878	1.19259	0.908731	0.544961
+PASS_Celiac	Pre-osteoblast	4300	886	1000	0.0989011	1.34751	0.805351	0.0999085
+PASS_Celiac	Smooth muscle cell	126	886	1000	0.13986	1.0627	1.19981	0.319216
+PASS_Celiac	Stromal/Osteo-CAR	4170	886	1000	0.622378	-0.347129	-1.24168	-0.147964

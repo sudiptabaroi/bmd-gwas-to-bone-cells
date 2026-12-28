@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.repro_NumberChildrenEverBorn_Pooled	Adipo-CAR	6446	893	1000	0.0929071	1.39462	-0.0507107	-0.00530743
+UKB_460K.repro_NumberChildrenEverBorn_Pooled	Fibroblast	389	893	1000	0.132867	1.0977	0.83837	0.367375
+UKB_460K.repro_NumberChildrenEverBorn_Pooled	Fibroblast/Articular Chondrocyte	1247	893	1000	0.271728	0.557425	-0.277915	-0.091859
+UKB_460K.repro_NumberChildrenEverBorn_Pooled	Osteoblast	2297	893	1000	0.724276	-0.594903	-0.896198	-0.262773
+UKB_460K.repro_NumberChildrenEverBorn_Pooled	Osteoblast/Early Osteocyte	98	893	1000	0.432567	0.074489	-0.620827	-0.388172
+UKB_460K.repro_NumberChildrenEverBorn_Pooled	Pre-osteoblast	4300	893	1000	0.0999001	1.27568	0.453247	0.059285
+UKB_460K.repro_NumberChildrenEverBorn_Pooled	Smooth muscle cell	126	893	1000	0.0809191	1.38417	0.14459	0.0409053
+UKB_460K.repro_NumberChildrenEverBorn_Pooled	Stromal/Osteo-CAR	4170	893	1000	0.00599401	2.85909	0.730493	0.092902

@@ -1,0 +1,119 @@
+gene_list	celltype	sample	difference
+A	Adipo-CAR	H14_MACS	-1.425
+A	Adipo-CAR	H21	-0.939
+A	Adipo-CAR	H23	-0.5582
+A	Adipo-CAR	H24	-0.5233
+A	Adipo-CAR	H32	-0.702
+A	Adipo-CAR	H33	-0.7278
+A	Adipo-CAR	H34	-1.052
+A	Adipo-CAR	H35	-0.5835
+A	Adipo-CAR	H36	-1.257
+A	Adipo-CAR	H38	-0.6837
+A	Adipo-CAR	H39	-0.8997
+A	Adipo-CAR	H41	-1.088
+A	Fibroblast	H23	-1.129
+A	Fibroblast/Articular Chondrocyte	H21	-0.7469
+A	Fibroblast/Articular Chondrocyte	H23	-0.7296
+A	Fibroblast/Articular Chondrocyte	H24	0.2518
+A	Fibroblast/Articular Chondrocyte	H32	-0.7216
+A	Fibroblast/Articular Chondrocyte	H33	0.662
+A	Fibroblast/Articular Chondrocyte	H41	0.9739
+A	Osteoblast	H14_MACS	1.066
+A	Osteoblast	H21	1.011
+A	Osteoblast	H23	0.6524
+A	Osteoblast	H24	0.8281
+A	Osteoblast	H32	1.644
+A	Osteoblast	H33	1.462
+A	Osteoblast	H34	0.8786
+A	Osteoblast	H35	1.282
+A	Osteoblast	H36	1.265
+A	Osteoblast	H38	1.466
+A	Osteoblast	H39	1.375
+A	Osteoblast	H41	1.561
+A	Osteoblast/Early Osteocyte	H14_MACS	1.763
+A	Osteoblast/Early Osteocyte	H23	3.144
+A	Pre-osteoblast	H14_MACS	-0.3303
+A	Pre-osteoblast	H21	0.0186
+A	Pre-osteoblast	H23	-0.4607
+A	Pre-osteoblast	H24	-0.3541
+A	Pre-osteoblast	H32	0.3806
+A	Pre-osteoblast	H33	-0.1476
+A	Pre-osteoblast	H34	-0.2065
+A	Pre-osteoblast	H35	-0.01899
+A	Pre-osteoblast	H36	-0.3766
+A	Pre-osteoblast	H38	-0.07808
+A	Pre-osteoblast	H39	-0.02304
+A	Pre-osteoblast	H41	-0.15
+A	Smooth muscle cell	H21	0.8831
+A	Smooth muscle cell	H23	-0.1215
+A	Stromal/Osteo-CAR	H14_MACS	-1.074
+A	Stromal/Osteo-CAR	H21	-0.2266
+A	Stromal/Osteo-CAR	H23	-0.7976
+A	Stromal/Osteo-CAR	H24	-0.2025
+A	Stromal/Osteo-CAR	H32	-0.601
+A	Stromal/Osteo-CAR	H33	-1.248
+A	Stromal/Osteo-CAR	H34	0.3804
+A	Stromal/Osteo-CAR	H35	-0.6793
+A	Stromal/Osteo-CAR	H36	0.3689
+A	Stromal/Osteo-CAR	H38	-0.7045
+A	Stromal/Osteo-CAR	H39	-0.4518
+A	Stromal/Osteo-CAR	H41	-1.297
+B	Adipo-CAR	H14_MACS	-1.623
+B	Adipo-CAR	H21	-1.006
+B	Adipo-CAR	H23	-0.7417
+B	Adipo-CAR	H24	-0.7489
+B	Adipo-CAR	H32	-0.9291
+B	Adipo-CAR	H33	-0.894
+B	Adipo-CAR	H34	-1.113
+B	Adipo-CAR	H35	-0.6761
+B	Adipo-CAR	H36	-1.185
+B	Adipo-CAR	H38	-0.7354
+B	Adipo-CAR	H39	-0.9914
+B	Adipo-CAR	H41	-1.119
+B	Fibroblast	H23	-1.068
+B	Fibroblast/Articular Chondrocyte	H21	-0.219
+B	Fibroblast/Articular Chondrocyte	H23	-0.663
+B	Fibroblast/Articular Chondrocyte	H24	0.3523
+B	Fibroblast/Articular Chondrocyte	H32	-0.5703
+B	Fibroblast/Articular Chondrocyte	H33	0.5997
+B	Fibroblast/Articular Chondrocyte	H41	0.9223
+B	Osteoblast	H14_MACS	1.021
+B	Osteoblast	H21	1.191
+B	Osteoblast	H23	0.5993
+B	Osteoblast	H24	0.8726
+B	Osteoblast	H32	1.689
+B	Osteoblast	H33	1.444
+B	Osteoblast	H34	0.9952
+B	Osteoblast	H35	1.413
+B	Osteoblast	H36	1.174
+B	Osteoblast	H38	1.429
+B	Osteoblast	H39	1.513
+B	Osteoblast	H41	1.481
+B	Osteoblast/Early Osteocyte	H14_MACS	2.113
+B	Osteoblast/Early Osteocyte	H23	3.605
+B	Pre-osteoblast	H14_MACS	-0.3795
+B	Pre-osteoblast	H21	0.3104
+B	Pre-osteoblast	H23	-0.4701
+B	Pre-osteoblast	H24	-0.2162
+B	Pre-osteoblast	H32	0.5468
+B	Pre-osteoblast	H33	0.1058
+B	Pre-osteoblast	H34	-0.1273
+B	Pre-osteoblast	H35	0.01635
+B	Pre-osteoblast	H36	-0.195
+B	Pre-osteoblast	H38	-0.1042
+B	Pre-osteoblast	H39	-0.02333
+B	Pre-osteoblast	H41	-0.07119
+B	Smooth muscle cell	H21	-0.1171
+B	Smooth muscle cell	H23	-0.2521
+B	Stromal/Osteo-CAR	H14_MACS	-1.132
+B	Stromal/Osteo-CAR	H21	-0.1592
+B	Stromal/Osteo-CAR	H23	-1.01
+B	Stromal/Osteo-CAR	H24	-0.2598
+B	Stromal/Osteo-CAR	H32	-0.7362
+B	Stromal/Osteo-CAR	H33	-1.256
+B	Stromal/Osteo-CAR	H34	0.2451
+B	Stromal/Osteo-CAR	H35	-0.7529
+B	Stromal/Osteo-CAR	H36	0.2061
+B	Stromal/Osteo-CAR	H38	-0.5893
+B	Stromal/Osteo-CAR	H39	-0.4979
+B	Stromal/Osteo-CAR	H41	-1.213

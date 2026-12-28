@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_Primary_biliary_cirrhosis	Adipo-CAR	6446	890	1000	0.00699301	2.86532	0.354299	0.0309493
+PASS_Primary_biliary_cirrhosis	Fibroblast	389	890	1000	0.25974	0.494147	-0.0326329	-0.0134058
+PASS_Primary_biliary_cirrhosis	Fibroblast/Articular Chondrocyte	1247	890	1000	0.176823	0.92361	0.612989	0.189495
+PASS_Primary_biliary_cirrhosis	Osteoblast	2297	890	1000	0.103896	1.29317	0.954509	0.217358
+PASS_Primary_biliary_cirrhosis	Osteoblast/Early Osteocyte	98	890	1000	0.260739	0.54376	0.159955	0.0903823
+PASS_Primary_biliary_cirrhosis	Pre-osteoblast	4300	890	1000	0.834166	-0.956465	-1.59105	-0.180975
+PASS_Primary_biliary_cirrhosis	Smooth muscle cell	126	890	1000	0.025974	2.20692	1.40262	0.383292
+PASS_Primary_biliary_cirrhosis	Stromal/Osteo-CAR	4170	890	1000	0.0629371	1.51677	-0.456895	-0.0500757

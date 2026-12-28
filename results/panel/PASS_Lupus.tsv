@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_Lupus	Adipo-CAR	6446	893	1000	0.041958	1.83943	0.503251	0.0473166
+PASS_Lupus	Fibroblast	389	893	1000	0.255744	0.550372	0.432667	0.186492
+PASS_Lupus	Fibroblast/Articular Chondrocyte	1247	893	1000	0.103896	1.30365	1.5306	0.507628
+PASS_Lupus	Osteoblast	2297	893	1000	0.836164	-0.954035	-1.09418	-0.28293
+PASS_Lupus	Osteoblast/Early Osteocyte	98	893	1000	0.589411	-0.342624	-0.993388	-0.590943
+PASS_Lupus	Pre-osteoblast	4300	893	1000	0.817183	-0.88921	-1.32756	-0.156036
+PASS_Lupus	Smooth muscle cell	126	893	1000	0.01998	2.2002	2.82025	0.742379
+PASS_Lupus	Stromal/Osteo-CAR	4170	893	1000	0.105894	1.24987	0.554749	0.0658645

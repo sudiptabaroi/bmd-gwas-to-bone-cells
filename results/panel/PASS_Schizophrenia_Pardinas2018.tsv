@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_Schizophrenia_Pardinas2018	Adipo-CAR	6446	913	1000	0.148851	1.03395	-1.80639	-0.182608
+PASS_Schizophrenia_Pardinas2018	Fibroblast	389	913	1000	0.642358	-0.435761	-1.00316	-0.446993
+PASS_Schizophrenia_Pardinas2018	Fibroblast/Articular Chondrocyte	1247	913	1000	0.017982	2.46936	1.34871	0.472466
+PASS_Schizophrenia_Pardinas2018	Osteoblast	2297	913	1000	0.206793	0.833463	0.00886391	0.00239526
+PASS_Schizophrenia_Pardinas2018	Osteoblast/Early Osteocyte	98	913	1000	0.021978	2.37782	1.59661	1.02878
+PASS_Schizophrenia_Pardinas2018	Pre-osteoblast	4300	913	1000	0.0689311	1.54771	0.409788	0.0520888
+PASS_Schizophrenia_Pardinas2018	Smooth muscle cell	126	913	1000	0.0629371	1.60138	1.03982	0.296374
+PASS_Schizophrenia_Pardinas2018	Stromal/Osteo-CAR	4170	913	1000	0.001998	3.71915	0.750965	0.094522

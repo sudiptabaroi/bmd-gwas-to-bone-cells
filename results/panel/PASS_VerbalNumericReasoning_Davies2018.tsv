@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_VerbalNumericReasoning_Davies2018	Adipo-CAR	6446	903	1000	0.013986	2.49649	-0.277593	-0.0273233
+PASS_VerbalNumericReasoning_Davies2018	Fibroblast	389	903	1000	0.211788	0.797959	0.297403	0.128967
+PASS_VerbalNumericReasoning_Davies2018	Fibroblast/Articular Chondrocyte	1247	903	1000	0.308691	0.462654	-0.494693	-0.160092
+PASS_VerbalNumericReasoning_Davies2018	Osteoblast	2297	903	1000	0.788212	-0.793195	-1.22202	-0.323068
+PASS_VerbalNumericReasoning_Davies2018	Osteoblast/Early Osteocyte	98	903	1000	0.142857	1.0131	0.637133	0.397118
+PASS_VerbalNumericReasoning_Davies2018	Pre-osteoblast	4300	903	1000	0.291708	0.49085	-0.511313	-0.063976
+PASS_VerbalNumericReasoning_Davies2018	Smooth muscle cell	126	903	1000	0.020979	2.20715	0.879298	0.234755
+PASS_VerbalNumericReasoning_Davies2018	Stromal/Osteo-CAR	4170	903	1000	0.001998	5.16022	2.47757	0.305583

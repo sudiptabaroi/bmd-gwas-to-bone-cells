@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_HbA1c	Adipo-CAR	6446	877	1000	0.216783	0.785939	-1.11071	-0.0902876
+UKB_460K.biochemistry_HbA1c	Fibroblast	389	877	1000	0.22977	0.715238	0.09094	0.0307743
+UKB_460K.biochemistry_HbA1c	Fibroblast/Articular Chondrocyte	1247	877	1000	0.198801	0.690215	0.485046	0.13785
+UKB_460K.biochemistry_HbA1c	Osteoblast	2297	877	1000	0.22977	0.746454	0.183921	0.0397788
+UKB_460K.biochemistry_HbA1c	Osteoblast/Early Osteocyte	98	877	1000	0.0999001	1.38652	1.20009	0.684387
+UKB_460K.biochemistry_HbA1c	Pre-osteoblast	4300	877	1000	0.044955	1.65819	0.79114	0.0824928
+UKB_460K.biochemistry_HbA1c	Smooth muscle cell	126	877	1000	0.0579421	1.64125	0.572244	0.132803
+UKB_460K.biochemistry_HbA1c	Stromal/Osteo-CAR	4170	877	1000	0.18981	0.835765	-0.296428	-0.0315996

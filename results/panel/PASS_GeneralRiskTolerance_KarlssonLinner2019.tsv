@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_GeneralRiskTolerance_KarlssonLinner2019	Adipo-CAR	6446	901	1000	0.0699301	1.53441	-0.204453	-0.0206441
+PASS_GeneralRiskTolerance_KarlssonLinner2019	Fibroblast	389	901	1000	0.443556	0.0340553	-0.261079	-0.119288
+PASS_GeneralRiskTolerance_KarlssonLinner2019	Fibroblast/Articular Chondrocyte	1247	901	1000	0.807193	-0.884962	-2.12472	-0.712005
+PASS_GeneralRiskTolerance_KarlssonLinner2019	Osteoblast	2297	901	1000	0.042957	1.73139	0.850608	0.224611
+PASS_GeneralRiskTolerance_KarlssonLinner2019	Osteoblast/Early Osteocyte	98	901	1000	0.0529471	1.75486	0.936068	0.571778
+PASS_GeneralRiskTolerance_KarlssonLinner2019	Pre-osteoblast	4300	901	1000	0.018981	2.26797	0.748971	0.095003
+PASS_GeneralRiskTolerance_KarlssonLinner2019	Smooth muscle cell	126	901	1000	0.00599401	2.97787	1.48201	0.404824
+PASS_GeneralRiskTolerance_KarlssonLinner2019	Stromal/Osteo-CAR	4170	901	1000	0.004995	2.86272	0.0687236	0.00859954

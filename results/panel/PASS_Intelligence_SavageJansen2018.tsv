@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_Intelligence_SavageJansen2018	Adipo-CAR	6446	912	1000	0.016983	2.27315	-0.353663	-0.0349616
+PASS_Intelligence_SavageJansen2018	Fibroblast	389	912	1000	0.488511	-0.0179495	-0.321704	-0.148097
+PASS_Intelligence_SavageJansen2018	Fibroblast/Articular Chondrocyte	1247	912	1000	0.470529	-0.0378073	-0.719185	-0.248038
+PASS_Intelligence_SavageJansen2018	Osteoblast	2297	912	1000	0.715285	-0.60747	-1.05052	-0.293007
+PASS_Intelligence_SavageJansen2018	Osteoblast/Early Osteocyte	98	912	1000	0.0649351	1.62584	1.13678	0.731988
+PASS_Intelligence_SavageJansen2018	Pre-osteoblast	4300	912	1000	0.117882	1.21541	0.138609	0.0187942
+PASS_Intelligence_SavageJansen2018	Smooth muscle cell	126	912	1000	0.025974	2.15784	1.68476	0.477788
+PASS_Intelligence_SavageJansen2018	Stromal/Osteo-CAR	4170	912	1000	0.000999001	5.65376	2.00676	0.252413

@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_Multiple_sclerosis	Adipo-CAR	6446	906	1000	0.0749251	1.55096	0.396943	0.0388306
+PASS_Multiple_sclerosis	Fibroblast	389	906	1000	0.0689311	1.55543	0.798224	0.300954
+PASS_Multiple_sclerosis	Fibroblast/Articular Chondrocyte	1247	906	1000	0.186813	0.828408	0.444249	0.126163
+PASS_Multiple_sclerosis	Osteoblast	2297	906	1000	0.671329	-0.483936	-0.580199	-0.146746
+PASS_Multiple_sclerosis	Osteoblast/Early Osteocyte	98	906	1000	0.484515	-0.0102022	-0.545286	-0.3013
+PASS_Multiple_sclerosis	Pre-osteoblast	4300	906	1000	0.746254	-0.65791	-0.631976	-0.0759404
+PASS_Multiple_sclerosis	Smooth muscle cell	126	906	1000	0.310689	0.4526	0.875779	0.213015
+PASS_Multiple_sclerosis	Stromal/Osteo-CAR	4170	906	1000	0.0809191	1.49594	0.290795	0.0339588

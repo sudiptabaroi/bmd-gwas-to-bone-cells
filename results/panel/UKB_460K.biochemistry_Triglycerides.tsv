@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_Triglycerides	Adipo-CAR	6446	918	1000	0.017982	2.24737	0.549844	0.0523248
+UKB_460K.biochemistry_Triglycerides	Fibroblast	389	918	1000	0.603397	-0.315787	-0.425699	-0.160952
+UKB_460K.biochemistry_Triglycerides	Fibroblast/Articular Chondrocyte	1247	918	1000	0.002997	3.37489	2.71975	0.816054
+UKB_460K.biochemistry_Triglycerides	Osteoblast	2297	918	1000	0.975025	-1.80874	-1.93411	-0.511138
+UKB_460K.biochemistry_Triglycerides	Osteoblast/Early Osteocyte	98	918	1000	0.0789211	1.52672	0.871178	0.535597
+UKB_460K.biochemistry_Triglycerides	Pre-osteoblast	4300	918	1000	0.71029	-0.570092	-1.12005	-0.140759
+UKB_460K.biochemistry_Triglycerides	Smooth muscle cell	126	918	1000	0.242757	0.682974	0.785821	0.198086
+UKB_460K.biochemistry_Triglycerides	Stromal/Osteo-CAR	4170	918	1000	0.0769231	1.52972	0.814469	0.0982265

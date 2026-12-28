@@ -1,0 +1,75 @@
+trait	group	reason
+UKB_460K.bmd_HEEL_TSCOREz	bone	Heel bone density, the scDRS authors' own list
+UKB_460K.blood_EOSINOPHIL_COUNT	blood	MAIN unrelated group: act mainly in developing blood cells, which are not among our cell types
+UKB_460K.blood_LYMPHOCYTE_COUNT	blood	MAIN unrelated group: act mainly in developing blood cells, which are not among our cell types
+UKB_460K.blood_MEAN_CORPUSCULAR_HEMOGLOBIN	blood	MAIN unrelated group: act mainly in developing blood cells, which are not among our cell types
+UKB_460K.blood_MONOCYTE_COUNT	blood	MAIN unrelated group: act mainly in developing blood cells, which are not among our cell types
+UKB_460K.blood_PLATELET_COUNT	blood	MAIN unrelated group: act mainly in developing blood cells, which are not among our cell types
+UKB_460K.blood_RBC_DISTRIB_WIDTH	blood	MAIN unrelated group: act mainly in developing blood cells, which are not among our cell types
+UKB_460K.blood_RED_COUNT	blood	MAIN unrelated group: act mainly in developing blood cells, which are not among our cell types
+UKB_460K.blood_WHITE_COUNT	blood	MAIN unrelated group: act mainly in developing blood cells, which are not among our cell types
+UKB_460K.pigment_HAIR	other_unrelated	Second unrelated group: act mainly in liver or pigment cells
+UKB_460K.biochemistry_TotalBilirubin	other_unrelated	Second unrelated group: act mainly in liver or pigment cells
+UKB_460K.biochemistry_AlanineAminotransferase	other_unrelated	Second unrelated group: act mainly in liver or pigment cells
+UKB_460K.biochemistry_TotalProtein	other_unrelated	Second unrelated group: act mainly in liver or pigment cells
+UKB_460K.body_HEIGHTz	skeletal_body	Possible real link: skeletal growth, body size, or alkaline phosphatase (partly made by bone)
+UKB_460K.biochemistry_AlkalinePhosphatase	skeletal_body	Possible real link: skeletal growth, body size, or alkaline phosphatase (partly made by bone)
+UKB_460K.body_WHRadjBMIz	skeletal_body	Possible real link: skeletal growth, body size, or alkaline phosphatase (partly made by bone)
+UKB_460K.body_BMIz	skeletal_body	Possible real link: skeletal growth, body size, or alkaline phosphatase (partly made by bone)
+UKB_460K.impedance_BASAL_METABOLIC_RATEz	skeletal_body	Possible real link: skeletal growth, body size, or alkaline phosphatase (partly made by bone)
+UKB_460K.biochemistry_SHBG	hormone	Possible real link: sex and thyroid hormones act on bone
+UKB_460K.biochemistry_Testosterone_Male	hormone	Possible real link: sex and thyroid hormones act on bone
+UKB_460K.repro_MENARCHE_AGE	hormone	Possible real link: sex and thyroid hormones act on bone
+UKB_460K.repro_MENOPAUSE_AGE	hormone	Possible real link: sex and thyroid hormones act on bone
+UKB_460K.body_BALDING1	hormone	Possible real link: sex and thyroid hormones act on bone
+UKB_460K.cancer_BREAST	hormone	Possible real link: sex and thyroid hormones act on bone
+UKB_460K.disease_HYPOTHYROIDISM_SELF_REP	hormone	Possible real link: sex and thyroid hormones act on bone
+UKB_460K.biochemistry_Cholesterol	metabolic	Possible real link: cholesterol, lipids and diabetes
+UKB_460K.biochemistry_HDLcholesterol	metabolic	Possible real link: cholesterol, lipids and diabetes
+UKB_460K.biochemistry_LDLdirect	metabolic	Possible real link: cholesterol, lipids and diabetes
+UKB_460K.biochemistry_Triglycerides	metabolic	Possible real link: cholesterol, lipids and diabetes
+UKB_460K.biochemistry_Glucose	metabolic	Possible real link: cholesterol, lipids and diabetes
+UKB_460K.biochemistry_HbA1c	metabolic	Possible real link: cholesterol, lipids and diabetes
+PASS_FastingGlucose_Manning	metabolic	Possible real link: cholesterol, lipids and diabetes
+PASS_Type_2_Diabetes	metabolic	Possible real link: cholesterol, lipids and diabetes
+PASS_AtrialFibrillation_Nielsen2018	heart_lung	Possible real link: blood vessel, muscle and connective tissue genes are shared with stromal cells
+PASS_Coronary_Artery_Disease	heart_lung	Possible real link: blood vessel, muscle and connective tissue genes are shared with stromal cells
+UKB_460K.bp_DIASTOLICadjMEDz	heart_lung	Possible real link: blood vessel, muscle and connective tissue genes are shared with stromal cells
+UKB_460K.bp_SYSTOLICadjMEDz	heart_lung	Possible real link: blood vessel, muscle and connective tissue genes are shared with stromal cells
+UKB_460K.disease_CARDIOVASCULAR	heart_lung	Possible real link: blood vessel, muscle and connective tissue genes are shared with stromal cells
+UKB_460K.disease_HYPERTENSION_DIAGNOSED	heart_lung	Possible real link: blood vessel, muscle and connective tissue genes are shared with stromal cells
+UKB_460K.lung_FEV1FVCzSMOKE	heart_lung	Possible real link: blood vessel, muscle and connective tissue genes are shared with stromal cells
+UKB_460K.lung_FVCzSMOKE	heart_lung	Possible real link: blood vessel, muscle and connective tissue genes are shared with stromal cells
+PASS_CD_deLange2017	immune	Possible real link: immune signals affect bone
+PASS_Celiac	immune	Possible real link: immune signals affect bone
+PASS_IBD_deLange2017	immune	Possible real link: immune signals affect bone
+PASS_Lupus	immune	Possible real link: immune signals affect bone
+PASS_Multiple_sclerosis	immune	Possible real link: immune signals affect bone
+PASS_Primary_biliary_cirrhosis	immune	Possible real link: immune signals affect bone
+PASS_Rheumatoid_Arthritis	immune	Possible real link: immune signals affect bone
+PASS_Type_1_Diabetes	immune	Possible real link: immune signals affect bone
+PASS_UC_deLange2017	immune	Possible real link: immune signals affect bone
+UKB_460K.disease_AID_ALL	immune	Possible real link: immune signals affect bone
+UKB_460K.disease_ALLERGY_ECZEMA_DIAGNOSED	immune	Possible real link: immune signals affect bone
+UKB_460K.disease_ASTHMA_DIAGNOSED	immune	Possible real link: immune signals affect bone
+UKB_460K.disease_RESPIRATORY_ENT	immune	Possible real link: immune signals affect bone
+PASS_ADHD_Demontis2018	brain	Possible real link: neurons share features with osteocytes
+PASS_Alzheimers_Jansen2019	brain	Possible real link: neurons share features with osteocytes
+PASS_BIP_Mullins2021	brain	Possible real link: neurons share features with osteocytes
+PASS_DrinksPerWeek_Liu2019	brain	Possible real link: neurons share features with osteocytes
+PASS_GeneralRiskTolerance_KarlssonLinner2019	brain	Possible real link: neurons share features with osteocytes
+PASS_Insomnia_Jansen2019	brain	Possible real link: neurons share features with osteocytes
+PASS_Intelligence_SavageJansen2018	brain	Possible real link: neurons share features with osteocytes
+PASS_MDD_Howard2019	brain	Possible real link: neurons share features with osteocytes
+PASS_ReactionTime_Davies2018	brain	Possible real link: neurons share features with osteocytes
+PASS_SWB	brain	Possible real link: neurons share features with osteocytes
+PASS_Schizophrenia_Pardinas2018	brain	Possible real link: neurons share features with osteocytes
+PASS_SleepDuration_Dashti2019	brain	Possible real link: neurons share features with osteocytes
+PASS_VerbalNumericReasoning_Davies2018	brain	Possible real link: neurons share features with osteocytes
+PASS_Worry_Nagel2018	brain	Possible real link: neurons share features with osteocytes
+UKB_460K.cov_EDU_COLLEGE	brain	Possible real link: neurons share features with osteocytes
+UKB_460K.cov_EDU_YEARS	brain	Possible real link: neurons share features with osteocytes
+UKB_460K.cov_SMOKING_STATUS	brain	Possible real link: neurons share features with osteocytes
+UKB_460K.mental_NEUROTICISM	brain	Possible real link: neurons share features with osteocytes
+UKB_460K.other_MORNINGPERSON	brain	Possible real link: neurons share features with osteocytes
+UKB_460K.repro_NumberChildrenEverBorn_Pooled	brain	Possible real link: neurons share features with osteocytes

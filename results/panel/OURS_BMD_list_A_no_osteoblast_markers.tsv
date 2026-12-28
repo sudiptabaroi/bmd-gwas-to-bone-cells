@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+OURS_BMD_list_A_no_osteoblast_markers	Adipo-CAR	6446	2157	1000	0.003996	3.29564	-0.735891	-0.0740569
+OURS_BMD_list_A_no_osteoblast_markers	Fibroblast	389	2157	1000	0.230769	0.739121	-0.146555	-0.0638564
+OURS_BMD_list_A_no_osteoblast_markers	Fibroblast/Articular Chondrocyte	1247	2157	1000	0.012987	2.65765	0.0726137	0.0247479
+OURS_BMD_list_A_no_osteoblast_markers	Osteoblast	2297	2157	1000	0.141858	1.12198	-0.577658	-0.155756
+OURS_BMD_list_A_no_osteoblast_markers	Osteoblast/Early Osteocyte	98	2157	1000	0.002997	3.65754	1.54126	0.936065
+OURS_BMD_list_A_no_osteoblast_markers	Pre-osteoblast	4300	2157	1000	0.0549451	1.66807	-1.01767	-0.131964
+OURS_BMD_list_A_no_osteoblast_markers	Smooth muscle cell	126	2157	1000	0.000999001	5.72176	3.39952	0.93405
+OURS_BMD_list_A_no_osteoblast_markers	Stromal/Osteo-CAR	4170	2157	1000	0.000999001	7.76361	2.2996	0.284687

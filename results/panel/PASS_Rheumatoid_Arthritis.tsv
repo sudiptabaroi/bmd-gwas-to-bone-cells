@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_Rheumatoid_Arthritis	Adipo-CAR	6446	895	1000	0.273726	0.547125	0.474756	0.0462197
+PASS_Rheumatoid_Arthritis	Fibroblast	389	895	1000	0.238761	0.700814	0.74663	0.303196
+PASS_Rheumatoid_Arthritis	Fibroblast/Articular Chondrocyte	1247	895	1000	0.165834	0.870862	0.856598	0.256913
+PASS_Rheumatoid_Arthritis	Osteoblast	2297	895	1000	0.646354	-0.419955	-0.700327	-0.173914
+PASS_Rheumatoid_Arthritis	Osteoblast/Early Osteocyte	98	895	1000	0.72028	-0.6481	-0.782133	-0.50198
+PASS_Rheumatoid_Arthritis	Pre-osteoblast	4300	895	1000	0.884116	-1.14097	-1.55305	-0.183495
+PASS_Rheumatoid_Arthritis	Smooth muscle cell	126	895	1000	0.138861	1.13041	0.844555	0.225017
+PASS_Rheumatoid_Arthritis	Stromal/Osteo-CAR	4170	895	1000	0.277722	0.595693	0.987718	0.113454

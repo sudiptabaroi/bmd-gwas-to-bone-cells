@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_AlanineAminotransferase	Adipo-CAR	6446	913	1000	0.027972	2.03407	1.25486	0.118767
+UKB_460K.biochemistry_AlanineAminotransferase	Fibroblast	389	913	1000	0.885115	-1.1815	-1.05248	-0.371719
+UKB_460K.biochemistry_AlanineAminotransferase	Fibroblast/Articular Chondrocyte	1247	913	1000	0.398601	0.155076	-0.227572	-0.0670051
+UKB_460K.biochemistry_AlanineAminotransferase	Osteoblast	2297	913	1000	0.643357	-0.435966	-0.579912	-0.149476
+UKB_460K.biochemistry_AlanineAminotransferase	Osteoblast/Early Osteocyte	98	913	1000	0.47952	-0.0703533	0.291196	0.175007
+UKB_460K.biochemistry_AlanineAminotransferase	Pre-osteoblast	4300	913	1000	0.486513	0.000890265	0.0307097	0.00366741
+UKB_460K.biochemistry_AlanineAminotransferase	Smooth muscle cell	126	913	1000	0.877123	-1.08234	0.651365	0.166605
+UKB_460K.biochemistry_AlanineAminotransferase	Stromal/Osteo-CAR	4170	913	1000	0.505495	-0.069909	-0.493301	-0.059469

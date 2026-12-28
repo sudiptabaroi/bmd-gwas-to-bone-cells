@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_SHBG	Adipo-CAR	6446	910	1000	0.033966	1.89861	0.759485	0.0683205
+UKB_460K.biochemistry_SHBG	Fibroblast	389	910	1000	0.686314	-0.539124	-0.49286	-0.179289
+UKB_460K.biochemistry_SHBG	Fibroblast/Articular Chondrocyte	1247	910	1000	0.042957	1.98216	1.45864	0.430431
+UKB_460K.biochemistry_SHBG	Osteoblast	2297	910	1000	0.934066	-1.356	-1.74878	-0.42772
+UKB_460K.biochemistry_SHBG	Osteoblast/Early Osteocyte	98	910	1000	0.779221	-0.775612	-1.49663	-0.888083
+UKB_460K.biochemistry_SHBG	Pre-osteoblast	4300	910	1000	0.381618	0.26816	-0.260922	-0.0284846
+UKB_460K.biochemistry_SHBG	Smooth muscle cell	126	910	1000	0.011988	2.67924	2.76843	0.681338
+UKB_460K.biochemistry_SHBG	Stromal/Osteo-CAR	4170	910	1000	0.02997	1.89271	0.421137	0.04766

@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_HDLcholesterol	Adipo-CAR	6446	866	1000	0.015984	2.34848	0.486142	0.0422925
+UKB_460K.biochemistry_HDLcholesterol	Fibroblast	389	866	1000	0.422577	0.092595	-0.529664	-0.203594
+UKB_460K.biochemistry_HDLcholesterol	Fibroblast/Articular Chondrocyte	1247	866	1000	0.012987	2.78435	2.41331	0.71607
+UKB_460K.biochemistry_HDLcholesterol	Osteoblast	2297	866	1000	0.72028	-0.608362	-1.2518	-0.295603
+UKB_460K.biochemistry_HDLcholesterol	Osteoblast/Early Osteocyte	98	866	1000	0.166833	0.864107	0.325618	0.202226
+UKB_460K.biochemistry_HDLcholesterol	Pre-osteoblast	4300	866	1000	0.214785	0.776953	-0.450784	-0.051663
+UKB_460K.biochemistry_HDLcholesterol	Smooth muscle cell	126	866	1000	0.011988	2.58115	1.39131	0.329742
+UKB_460K.biochemistry_HDLcholesterol	Stromal/Osteo-CAR	4170	866	1000	0.18981	0.852251	-0.535527	-0.0591302

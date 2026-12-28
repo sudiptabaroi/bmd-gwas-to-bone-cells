@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_Alzheimers_Jansen2019	Adipo-CAR	6446	886	1000	0.869131	-1.12904	-2.01118	-0.203071
+PASS_Alzheimers_Jansen2019	Fibroblast	389	886	1000	0.0969031	1.30013	0.22663	0.0875775
+PASS_Alzheimers_Jansen2019	Fibroblast/Articular Chondrocyte	1247	886	1000	0.001998	4.58241	3.68848	1.09285
+PASS_Alzheimers_Jansen2019	Osteoblast	2297	886	1000	0.263736	0.603144	0.249598	0.0720982
+PASS_Alzheimers_Jansen2019	Osteoblast/Early Osteocyte	98	886	1000	0.404595	0.141993	0.242303	0.145511
+PASS_Alzheimers_Jansen2019	Pre-osteoblast	4300	886	1000	0.150849	1.06538	0.600056	0.0759256
+PASS_Alzheimers_Jansen2019	Smooth muscle cell	126	886	1000	0.362637	0.338238	-0.70917	-0.186894
+PASS_Alzheimers_Jansen2019	Stromal/Osteo-CAR	4170	886	1000	0.832168	-0.941912	-1.08186	-0.136849

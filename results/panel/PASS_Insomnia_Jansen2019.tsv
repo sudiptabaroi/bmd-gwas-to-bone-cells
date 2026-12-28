@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_Insomnia_Jansen2019	Adipo-CAR	6446	889	1000	0.983017	-1.89945	-2.75435	-0.285694
+PASS_Insomnia_Jansen2019	Fibroblast	389	889	1000	0.442557	0.0852944	-0.355732	-0.16068
+PASS_Insomnia_Jansen2019	Fibroblast/Articular Chondrocyte	1247	889	1000	0.153846	0.973518	0.432897	0.147385
+PASS_Insomnia_Jansen2019	Osteoblast	2297	889	1000	0.125874	1.16024	0.620821	0.170444
+PASS_Insomnia_Jansen2019	Osteoblast/Early Osteocyte	98	889	1000	0.000999001	3.92051	3.53296	2.03627
+PASS_Insomnia_Jansen2019	Pre-osteoblast	4300	889	1000	0.00799201	2.61793	1.55336	0.202874
+PASS_Insomnia_Jansen2019	Smooth muscle cell	126	889	1000	0.122877	1.13411	0.881394	0.231926
+PASS_Insomnia_Jansen2019	Stromal/Osteo-CAR	4170	889	1000	0.043956	1.73453	0.4459	0.0545927

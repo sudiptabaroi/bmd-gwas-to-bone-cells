@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_AlkalinePhosphatase	Adipo-CAR	6446	912	1000	0.000999001	4.14131	2.44375	0.206049
+UKB_460K.biochemistry_AlkalinePhosphatase	Fibroblast	389	912	1000	0.383616	0.24172	0.0212318	0.00813231
+UKB_460K.biochemistry_AlkalinePhosphatase	Fibroblast/Articular Chondrocyte	1247	912	1000	0.539461	-0.157778	-1.10793	-0.332902
+UKB_460K.biochemistry_AlkalinePhosphatase	Osteoblast	2297	912	1000	0.212787	0.770426	0.359474	0.0821198
+UKB_460K.biochemistry_AlkalinePhosphatase	Osteoblast/Early Osteocyte	98	912	1000	0.407592	0.180358	0.634182	0.363997
+UKB_460K.biochemistry_AlkalinePhosphatase	Pre-osteoblast	4300	912	1000	0.861139	-1.11667	-1.90199	-0.208403
+UKB_460K.biochemistry_AlkalinePhosphatase	Smooth muscle cell	126	912	1000	0.001998	3.21754	2.89932	0.717364
+UKB_460K.biochemistry_AlkalinePhosphatase	Stromal/Osteo-CAR	4170	912	1000	0.482517	0.0103733	-0.732629	-0.0802834

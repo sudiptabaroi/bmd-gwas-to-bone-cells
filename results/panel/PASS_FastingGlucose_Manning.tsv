@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+PASS_FastingGlucose_Manning	Adipo-CAR	6446	876	1000	0.687313	-0.489296	-1.12486	-0.0952441
+PASS_FastingGlucose_Manning	Fibroblast	389	876	1000	0.681319	-0.537638	-0.886871	-0.332103
+PASS_FastingGlucose_Manning	Fibroblast/Articular Chondrocyte	1247	876	1000	0.041958	1.9611	2.16614	0.629292
+PASS_FastingGlucose_Manning	Osteoblast	2297	876	1000	0.193806	0.836471	0.649927	0.143359
+PASS_FastingGlucose_Manning	Osteoblast/Early Osteocyte	98	876	1000	0.026973	2.32797	2.16158	1.25958
+PASS_FastingGlucose_Manning	Pre-osteoblast	4300	876	1000	0.364635	0.317943	-0.0595111	-0.00622569
+PASS_FastingGlucose_Manning	Smooth muscle cell	126	876	1000	0.460539	0.0134569	-0.116361	-0.0284999
+PASS_FastingGlucose_Manning	Stromal/Osteo-CAR	4170	876	1000	0.543457	-0.131732	-1.02342	-0.111264

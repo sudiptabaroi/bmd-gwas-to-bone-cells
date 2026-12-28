@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_TotalBilirubin	Adipo-CAR	6446	880	1000	0.022977	2.11391	1.1303	0.0986339
+UKB_460K.biochemistry_TotalBilirubin	Fibroblast	389	880	1000	0.308691	0.373808	0.289343	0.108066
+UKB_460K.biochemistry_TotalBilirubin	Fibroblast/Articular Chondrocyte	1247	880	1000	0.145854	1.06828	0.414559	0.118107
+UKB_460K.biochemistry_TotalBilirubin	Osteoblast	2297	880	1000	0.936064	-1.38392	-1.75786	-0.412125
+UKB_460K.biochemistry_TotalBilirubin	Osteoblast/Early Osteocyte	98	880	1000	0.815185	-0.885816	-0.7566	-0.429058
+UKB_460K.biochemistry_TotalBilirubin	Pre-osteoblast	4300	880	1000	0.813187	-0.89968	-1.42312	-0.166691
+UKB_460K.biochemistry_TotalBilirubin	Smooth muscle cell	126	880	1000	0.010989	2.66184	2.16175	0.528772
+UKB_460K.biochemistry_TotalBilirubin	Stromal/Osteo-CAR	4170	880	1000	0.00999001	2.58093	1.7035	0.19514

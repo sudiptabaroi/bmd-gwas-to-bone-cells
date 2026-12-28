@@ -1,0 +1,98 @@
+# Which human bone cells use the genes linked to bone density?
+
+A genome-wide association study (GWAS) shows which genes are linked to a trait, but not which cells they act in. This project combines a public heel bone density GWAS (426,824 people) with single-cell RNA-seq from human femoral heads (19,073 mesenchymal cells, 12 donors) to ask which cell types use those genes more than expected by chance.
+
+## Answer
+
+**Osteoblasts and the osteoblast/early osteocyte cluster express the genes linked to bone density more strongly than expected by chance.**
+
+- **What was measured:** for each cell, the average expression of the genes linked to bone density, compared with 1,000 random gene lists of similar expression level.
+- **How specific it is:** the same test was run with gene lists for 73 other traits and diseases (such as height, cholesterol and schizophrenia), published by the authors of the scDRS method. In both cell types, the bone density genes scored higher than the genes of all 73 other traits.
+- **How many genes it depends on:** in osteoblasts, removing 33 of the 2,190 bone density genes was enough to lose the result. These 33 are well-known bone genes and osteoblast marker genes. In the osteoblast/early osteocyte cluster, the result remained after removing the same 33 genes, but this cluster has only 98 cells.
+
+![Bone density against 73 other traits](figures/4_trait_panel.png)
+
+*How to read it: each row is a cell type and each small mark is one trait. Marks further right mean the cells express that trait's genes more strongly than random genes. Bone density (orange) is furthest right only in the two osteoblast rows.*
+
+| Cell type | z, all significant genes | z, 1,000 genes | Rank of bone density among 74 traits | Conclusion |
+|---|---|---|---|---|
+| Osteoblast/Early Osteocyte (98 cells) | 6.7 | 6.8 | **1** | Linked, and the most robust; few cells |
+| Osteoblast (2,297) | 5.9 | 5.1 | **1** | Linked, but dependent on 33 of 2,190 genes |
+| Pre-osteoblast (4,300) | 4.2 | 3.1 | 3 | Weaker link |
+| Stromal/Osteo-CAR (4,170) | 5.3 | 2.6 | 32 | **Not specific:** 58% of all traits pass here |
+| Smooth muscle, fibroblast groups, Adipo-CAR | | | 27-68 | No specific link |
+
+## Checks, with rules set before the scores were seen
+
+| Check | Osteoblast | Osteoblast/Early Osteocyte |
+|---|---|---|
+| Scores above all 8 blood cell traits (unrelated controls) | 5.1 vs 0.2 at most | 6.8 vs 1.1 at most |
+| In the top 5 of 74 traits | 1st | 1st |
+| Still passes without well-known bone genes (two gene lists) | P = 0.002, 0.03 | P = 0.001, 0.001 |
+| *No rule set:* also without the top 100 osteoblast marker genes | **No** (P = 0.14, 0.24) | Yes (P = 0.003, 0.004) |
+
+**What the last row means.** Removing the well-known bone genes and the top 100 osteoblast marker genes takes out 33 of the 2,190 genes in the full list, and 26 of the 932 in the shorter list. Osteoblasts then no longer score higher than chance. Part of that drop is expected, because the test removes the genes that make osteoblasts distinctive. The osteoblast/early osteocyte cluster still scores higher than chance, but it has only 98 cells, and only 2 donors had 20 or more of them.
+
+**A useful positive control.** All 8 blood cell traits passed in Adipo-CAR cells, which support blood formation in the marrow. That was expected before the scores were seen.
+
+![Cell type scores and donors](figures/3_celltype_scores.png)
+
+*How to read it: List A is all significant bone density genes; List B is a 1,000-gene version. Left: filled marks pass the test (FDR < 5%). Right: each grey dot is one donor with at least 20 cells of that type. Dots right of zero mean the cell type scores higher than that donor's other cell types. This panel shows whether donors agree; it is not a test of the link to bone density.*
+
+## A software problem worth knowing about
+
+MAGMA gave 228 strong genes exactly the same P value, 5e-10, although some contain SNPs with P below 1e-100. They landed at ranks 1,091-1,318, so the usual "top 1,000 genes" list would have dropped `COL1A1`, `SFRP4` and `TNFRSF11B`. The likely cause is a limit in a backup calculation. The main analysis therefore uses **all** significant genes, and the 1,000-gene check places the tied genes first. This was decided before scoring any cells.
+
+## Data check
+
+![Manhattan plot](figures/2_bmd_manhattan.png)
+
+- 7,435,355 SNPs after filtering; 523 significant regions by simple 1 Mb grouping (the original study reports 515 loci).
+- Genomic inflation (lambda) is 2.0. This is plausible for a trait influenced by thousands of SNPs in a very large sample, but lambda alone cannot rule out bias. LD score regression would be the next test.
+- 2,531 of 18,120 genes are significant, including all 11 known bone genes checked.
+
+## Method
+
+| Step | Script |
+|---|---|
+| GWAS quality control, regions, plots. Uses `P.NI`, the P value its authors recommend for bone density | `01_gwas_qc.py` |
+| SNPs to genes with MAGMA (gene plus 10 kb each side, 1000 Genomes European LD) | `02_magma.sh` |
+| Export raw counts and labels from Seurat | `03_export_cells.R` |
+| Score cells with scDRS against 1,000 random matched gene sets, adjusting for donor and genes detected | `04_score_cells.py` |
+| Score 74 published trait gene lists in the same cells | `05_trait_panel.py`, `overnight.sh` |
+| Compare traits, using groups fixed in advance in `trait_groups.tsv` | `06_compare_traits.py` |
+
+The scoring step was tested on artificial cells: it found a signal planted in osteoblasts and reported nothing when none was planted.
+
+## Limitations
+
+- This shows association, not cause.
+- **Only mesenchymal cells were tested.** Osteoclasts are absent and mature osteocytes nearly so, so their importance cannot be judged here.
+- Donors were osteoarthritis patients having hip replacement, not healthy volunteers.
+- MAGMA assigns SNPs to genes by position. The gene a SNP really controls may be further away.
+- The MHC region is excluded because its genes cannot be separated, which also drops a few candidates such as `COL11A2`.
+- The GWAS measured heel bone by ultrasound in people of British ancestry. Results may differ at the hip or spine, or in other populations.
+- Osteoblast lineage enrichment for bone density has been reported before, including in these cells ([2026 preprint](https://www.medrxiv.org/content/10.64898/2026.09.09.26362574v1)). This is a reproduction with extra checks, not a first discovery.
+
+## Run it
+
+Needs Linux, conda, R with SeuratObject, about 16 GB of RAM and 10 GB of disk. The annotated Seurat object comes from [human-femoral-head-stromal-atlas](https://github.com/sudiptabaroi/human-femoral-head-stromal-atlas).
+
+```bash
+conda env create -f environment.yml && conda env create -f environment-cells.yml
+mkdir -p data && curl -L -o data/ebmd_gwas.txt.gz https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/Biobank2-British-Bmd-As-C-Gwas-SumStats.txt.gz
+conda activate gwas  && python scripts/01_gwas_qc.py && bash scripts/02_magma.sh      # about 1 hour
+Rscript scripts/03_export_cells.R path/to/annotated_seurat.rds
+conda activate cells && python scripts/04_score_cells.py                              # about 10 minutes
+bash scripts/overnight.sh path/to/trait_gene_lists                                    # about 4 hours
+python scripts/06_compare_traits.py
+```
+
+## Data and tools
+
+- **GWAS:** Morris et al., *Nature Genetics* 2019, GWAS Catalog [GCST006979](https://www.ebi.ac.uk/gwas/studies/GCST006979)
+- **Cells:** [GSE253355](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253355), Bandyopadhyay et al., *Cell* 2024
+- **Trait gene lists and scDRS:** Zhang et al., *Nature Genetics* 2022, [figshare 19312583](https://doi.org/10.6084/m9.figshare.19312583)
+- **MAGMA:** de Leeuw et al., *PLoS Computational Biology* 2015
+- Related: [gwas-from-genotypes-1000g](https://github.com/sudiptabaroi/gwas-from-genotypes-1000g), a GWAS from raw genotypes tested against a known answer
+- Code written with assistance from Claude (Anthropic)

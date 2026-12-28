@@ -1,0 +1,9 @@
+trait	celltype	n_cell	n_genes	n_ctrl	assoc_mcp	assoc_mcz	mean_z	mean_score
+UKB_460K.biochemistry_Testosterone_Male	Adipo-CAR	6446	886	1000	0.278721	0.541356	0.545446	0.0457781
+UKB_460K.biochemistry_Testosterone_Male	Fibroblast	389	886	1000	0.567433	-0.240189	-0.483913	-0.15674
+UKB_460K.biochemistry_Testosterone_Male	Fibroblast/Articular Chondrocyte	1247	886	1000	0.162837	0.928293	0.551011	0.147434
+UKB_460K.biochemistry_Testosterone_Male	Osteoblast	2297	886	1000	0.521479	-0.148033	-0.616164	-0.140984
+UKB_460K.biochemistry_Testosterone_Male	Osteoblast/Early Osteocyte	98	886	1000	0.603397	-0.352418	-0.880045	-0.49911
+UKB_460K.biochemistry_Testosterone_Male	Pre-osteoblast	4300	886	1000	0.615385	-0.359607	-0.428157	-0.0455816
+UKB_460K.biochemistry_Testosterone_Male	Smooth muscle cell	126	886	1000	0.012987	2.38802	2.74217	0.637705
+UKB_460K.biochemistry_Testosterone_Male	Stromal/Osteo-CAR	4170	886	1000	0.147852	1.0134	0.153594	0.0168917
