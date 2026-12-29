@@ -73,6 +73,65 @@ Blue: GWAS. Orange: single-cell data. Grey: analysis and checks. Green: result.
 
 *How to read it: List A is all significant bone density genes; List B is a 1,000-gene version. Left: filled marks pass the test (FDR < 5%). Right: each grey dot is one donor with at least 20 cells of that type. Dots right of zero mean the cell type scores higher than that donor's other cell types. This panel shows whether donors agree; it is not a test of the link to bone density.*
 
+## Candidate genes for follow-up
+
+A GWAS points at hundreds of genes, most of which nobody has studied in bone. Step 8 asks which of them
+are worth a closer look: strongly associated with bone density, **and** expressed in osteoblast-lineage
+cells, **and** barely present in the bone literature.
+
+Papers are counted from NCBI's curated gene-to-paper links rather than by searching the gene symbol as
+text, so symbols that are also ordinary words (`EN1`, `MSRA`, `SEPT5`) cannot inflate the count. A paper
+counts as a bone paper if it matches a fixed query of bone MeSH terms and phrases, written into
+`scripts/08_candidate_genes.py`.
+
+Of 2,401 significant genes outside the MHC, 1,678 have two or fewer bone papers, and **912 of those are
+expressed in at least 10% of osteoblasts or early osteocyte-like cells**.
+
+![Candidate genes](figures/6_candidate_genes.png)
+
+### The ten strongest
+
+| Gene | MAGMA rank | Papers | Of those, bone | % of osteoblasts | % of early osteocytes |
+|---|---|---|---|---|---|
+| *TMEM135* | 4 | 22 | 2 | 40 | 59 |
+| *TANC1* | 8 | 79 | 0 | 57 | 82 |
+| *PLXDC2* | 12 | 47 | 1 | 28 | 15 |
+| *BCAS3* | 14 | 75 | 1 | 59 | 76 |
+| *MSRA* | 19 | 83 | 0 | 20 | 28 |
+| *EYA2* | 24 | 88 | 1 | 55 | 44 |
+| *ADGRD1* | 25 | 41 | 0 | 28 | 78 |
+| *RHPN2* | 26 | 52 | 1 | 5 | 36 |
+| *ACYP2* | 27 | 74 | 1 | 41 | 57 |
+| *CMIP* | 28 | 68 | 0 | 10 | 20 |
+
+The full table of all 2,401 genes is in `results/candidate_genes.tsv`.
+
+### Does the screen behave sensibly?
+
+Genes already known in bone give a reference point, and they fall into three useful groups.
+
+| Gene | Bone papers | % of osteoblasts | What it shows |
+|---|---|---|---|
+| *RUNX2* | 1,341 | 98 | Well studied and strongly expressed, as expected |
+| *COL1A1* | 382 | 85 | The same |
+| *ESR1* | 376 of 5,980 | 74 | Most of its papers are not about bone, and the count separates them |
+| *TNFRSF11A* | 1,127 | 0.2 | An osteoclast receptor, correctly absent from these cells |
+| *SOST* | 812 | 3.6 | A mature osteocyte gene, barely captured in this dataset |
+| *WNT16* | 35 | 0.2 | A real bone gene that this filter would miss |
+
+The last two rows are the honest warning: the expression filter has false negatives. Genes that act in cell
+types this dataset does not capture well, or that are hard to detect, drop out even when they matter.
+
+### What this list is, and is not
+
+- **A screen, not evidence.** These genes are starting points for an experiment, not findings.
+- **Few papers is not the same as unknown.** A gene named only in a GWAS supplementary table gets no curated
+  paper link. A looser text search finds a few extra mentions for some of these genes.
+- **The gene may be the wrong one.** MAGMA assigns SNPs to genes by position, and the causal gene can sit
+  further away.
+- **A knockout may not match the human effect.** These variants shift bone density slightly, so removing the
+  gene entirely can give a much larger or quite different phenotype.
+
 ## A software problem worth knowing about
 
 MAGMA gave 228 strong genes exactly the same P value, 5e-10, although some contain SNPs with P below 1e-100. They landed at ranks 1,091-1,318, so the usual "top 1,000 genes" list would have dropped `COL1A1`, `SFRP4` and `TNFRSF11B`. The likely cause is a limit in a backup calculation. The main analysis therefore uses **all** significant genes, and the 1,000-gene check places the tied genes first. This was decided before scoring any cells.
@@ -102,6 +161,7 @@ MAGMA gave 228 strong genes exactly the same P value, 5e-10, although some conta
 | Score cells with scDRS against 1,000 random matched gene sets, adjusting for donor and genes detected | `04_score_cells.py` |
 | Score 74 published trait gene lists in the same cells | `05_trait_panel.py`, `overnight.sh` |
 | Compare traits, using groups fixed in advance in `trait_groups.tsv` | `06_compare_traits.py` |
+| Candidate genes: association, expression in osteoblasts and bone literature | `08_candidate_genes.py` |
 
 The scoring step was tested on artificial cells: it found a signal planted in osteoblasts and reported nothing when none was planted.
 
@@ -127,6 +187,7 @@ Rscript scripts/03_export_cells.R path/to/annotated_seurat.rds
 conda activate cells && python scripts/04_score_cells.py                              # about 10 minutes
 bash scripts/overnight.sh path/to/trait_gene_lists                                    # about 4 hours
 python scripts/06_compare_traits.py
+python scripts/08_candidate_genes.py                                                  # about 1 minute
 ```
 
 ## Data and tools
